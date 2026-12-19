@@ -39,7 +39,7 @@ gelbooru_api_rs/
 ├── ROADMAP.md                  # Implementation roadmap with checkboxes
 ├── README.md                   # Primary documentation (English)
 ├── README.ru.md                # Russian documentation mirror
-├── .env.dist                   # Template for GELBOORU_API_KEY, GELBOORU_USER_ID, GELBOORU_API_ENDPOINT
+├── .env.example                # Template for GELBOORU_API_KEY, GELBOORU_USER_ID, GELBOORU_API_ENDPOINT
 ├── locales/
 │   ├── en-US/                  # English Fluent bundles (client.ftl, errors.ftl, models.ftl, mcp.ftl)
 │   └── ru-RU/                  # Russian Fluent bundles (client.ftl, errors.ftl, models.ftl, mcp.ftl)

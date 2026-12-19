@@ -2,7 +2,7 @@
 
 ## Stage 1 — Foundation & Architecture
 - [x] Build crate on Rust Edition 2024 over `moonclient` (`features = ["xml"]`).
-- [x] Configure `Cargo.toml` feature flags (`mcp`, `download`, `experimental`, `mutating-tests`, `strict-schema`), dual license (`MIT OR Apache-2.0`), `.gitignore`, and `.env.dist`.
+- [x] Configure `Cargo.toml` feature flags (`mcp`, `download`, `experimental`, `mutating-tests`, `strict-schema`), dual license (`MIT OR Apache-2.0`), `.gitignore`, and `.env.example`.
 - [x] Create Project Fluent i18n bundles (`locales/en-US/` and `locales/ru-RU/`) with English fallback and 100% key symmetry test.
 - [x] Create `AGENTS.MD`, `PROJECT_MEMORY.md`, and `ROADMAP.md`.
 

@@ -4,7 +4,7 @@
 [![Documentation](https://docs.rs/gelbooru_api_rs/badge.svg)](https://docs.rs/gelbooru_api_rs)
 [![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE-MIT)
 
-**Русский** | [English](README.en.md)
+[English](README.md) | **Русский**
 
 Асинхронная, типобезопасная и отказоустойчивая библиотека на Rust для полноценного взаимодействия с API платформы [Gelbooru](https://gelbooru.com).
 

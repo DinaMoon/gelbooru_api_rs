@@ -4,7 +4,7 @@
 [![Documentation](https://docs.rs/gelbooru_api_rs/badge.svg)](https://docs.rs/gelbooru_api_rs)
 [![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE-MIT)
 
-[Русский](README.ru.md) | **English**
+**English** | [Русский](README.ru.md)
 
 An asynchronous, type-safe, and resilient Rust library for full-featured interaction with the [Gelbooru](https://gelbooru.com) platform API.
 
