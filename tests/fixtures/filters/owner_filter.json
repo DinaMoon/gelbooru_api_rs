@@ -1,0 +1,40 @@
+{
+  "@attributes": {
+    "count": 10282226,
+    "limit": 1,
+    "offset": 0
+  },
+  "post": [
+    {
+      "change": 1779421549,
+      "created_at": "Thu May 21 22:45:49 -0500 2026",
+      "creator_id": 6498,
+      "directory": "bb/53",
+      "file_url": "https://img2.gelbooru.com/images/bb/53/bb537498446c8f197e6965b7beb863ee.jpg",
+      "has_children": "false",
+      "has_comments": "false",
+      "has_notes": "false",
+      "height": 1042,
+      "id": 14128759,
+      "image": "bb537498446c8f197e6965b7beb863ee.jpg",
+      "md5": "bb537498446c8f197e6965b7beb863ee",
+      "owner": "danbooru",
+      "parent_id": 0,
+      "post_locked": 0,
+      "preview_height": 350,
+      "preview_url": "https://gelbooru.com/thumbnails/bb/53/thumbnail_bb537498446c8f197e6965b7beb863ee.jpg",
+      "preview_width": 342,
+      "rating": "general",
+      "sample": 0,
+      "sample_height": 0,
+      "sample_url": "",
+      "sample_width": 0,
+      "score": 0,
+      "source": "https://x.com/mesuki_peropero/status/1701130024810906076",
+      "status": "active",
+      "tags": "1boy 1girl bag bow bowtie breasts collared_shirt fushiguro_megumi hand_up handbag jacket jujutsu_kaisen large_breasts long_hair long_sleeves looking_at_object looking_down mesuki_peropero monochrome multicolored_hair necktie open_clothes open_jacket ryoumen_sukuna_(jujutsu_kaisen) school_bag shirt short_hair spiked_hair sweater two-tone_hair upper_body white_background",
+      "title": "",
+      "width": 1020
+    }
+  ]
+}

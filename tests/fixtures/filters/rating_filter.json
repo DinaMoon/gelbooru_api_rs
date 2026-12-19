@@ -1,0 +1,40 @@
+{
+  "@attributes": {
+    "count": 4,
+    "limit": 1,
+    "offset": 0
+  },
+  "post": [
+    {
+      "change": 1681369715,
+      "created_at": "Fri Nov 12 18:31:19 -0600 2010",
+      "creator_id": 20788,
+      "directory": "1b/04",
+      "file_url": "https://img2.gelbooru.com/images/1b/04/1b04f5bcafb1d5a7e9fedf89c971f526.jpeg",
+      "has_children": "false",
+      "has_comments": "false",
+      "has_notes": "false",
+      "height": 1473,
+      "id": 972129,
+      "image": "1b04f5bcafb1d5a7e9fedf89c971f526.jpeg",
+      "md5": "1b04f5bcafb1d5a7e9fedf89c971f526",
+      "owner": "spotless",
+      "parent_id": 0,
+      "post_locked": 0,
+      "preview_height": 350,
+      "preview_url": "https://gelbooru.com/thumbnails/1b/04/thumbnail_1b04f5bcafb1d5a7e9fedf89c971f526.jpg",
+      "preview_width": 261,
+      "rating": "safe",
+      "sample": 1,
+      "sample_height": 1137,
+      "sample_url": "https://img2.gelbooru.com/samples/1b/04/sample_1b04f5bcafb1d5a7e9fedf89c971f526.jpg",
+      "sample_width": 850,
+      "score": 12,
+      "source": "",
+      "status": "active",
+      "tags": "2girls bikini blue_eyes blue_hair castle fujinami_ryuunosuke green_hair highres horns legs long_hair lum multiple_girls oni scan short_hair sunset swimsuit thighs urusei_yatsura",
+      "title": "",
+      "width": 1101
+    }
+  ]
+}

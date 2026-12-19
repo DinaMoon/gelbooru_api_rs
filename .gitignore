@@ -1,0 +1,12 @@
+/target
+.env
+
+*.code-workspace
+*.zip
+
+# Session files containing secret API keys
+*.session
+*.session.json
+
+# Runtime log files
+*.log

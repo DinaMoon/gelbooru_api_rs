@@ -1,0 +1,40 @@
+{
+  "@attributes": {
+    "count": 1,
+    "limit": 1,
+    "offset": 0
+  },
+  "post": [
+    {
+      "change": 1757088041,
+      "created_at": "Fri Sep 05 11:00:40 -0500 2025",
+      "creator_id": 6498,
+      "directory": "d8/7c",
+      "file_url": "https://img2.gelbooru.com/images/d8/7c/d87cb40c9d9aa4a592970ffaf026e521.jpg",
+      "has_children": "false",
+      "has_comments": "false",
+      "has_notes": "false",
+      "height": 2894,
+      "id": 12582330,
+      "image": "d87cb40c9d9aa4a592970ffaf026e521.jpg",
+      "md5": "d87cb40c9d9aa4a592970ffaf026e521",
+      "owner": "danbooru",
+      "parent_id": 0,
+      "post_locked": 0,
+      "preview_height": 247,
+      "preview_url": "https://gelbooru.com/thumbnails/d8/7c/thumbnail_d87cb40c9d9aa4a592970ffaf026e521.jpg",
+      "preview_width": 350,
+      "rating": "sensitive",
+      "sample": 1,
+      "sample_height": 601,
+      "sample_url": "https://img2.gelbooru.com/samples/d8/7c/sample_d87cb40c9d9aa4a592970ffaf026e521.jpg",
+      "sample_width": 850,
+      "score": 31,
+      "source": "https://twitter.com/dir4ct_c/status/1963608824465756216",
+      "status": "active",
+      "tags": "3girls absurdres barefoot black_hair blue_eyes capelet commentary derivative_work dress grey_hair hand_on_another&#039;s_leg highres holding_another&#039;s_foot long_hair looking_at_viewer multiple_girls necktie neva_(dir4ct_c) open_mouth red_necktie subarashiki_hibi tachibana_kimika takashima_zakuro toe_sucking toes tongue tongue_out white_capelet white_dress yuri",
+      "title": "",
+      "width": 4093
+    }
+  ]
+}

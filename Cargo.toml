@@ -1,0 +1,88 @@
+[package]
+name = "gelbooru_api_rs"
+version = "0.7.0"
+edition = "2024"
+authors = ["DinaMoon"]
+description = "High-performance, type-safe asynchronous Rust SDK for the Gelbooru API"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/DinaMoon/gelbooru_api_rs"
+documentation = "https://docs.rs/gelbooru_api_rs"
+readme = "README.md"
+keywords = ["gelbooru", "booru", "anime", "imageboard", "api"]
+categories = ["api-bindings", "web-programming"]
+exclude = [
+    "*.session",
+    "*.session.json",
+    "*.zip",
+    "*.log",
+    ".env",
+]
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs", "--document-private-items"]
+
+[features]
+default = ["experimental", "mcp"]
+# Enables the built-in MCP server on top of rmcp
+mcp = ["dep:rmcp", "dep:base64", "tokio/io-util", "tokio/io-std"]
+# Enables the asynchronous media download module (Downloader)
+download = ["dep:futures-util", "tokio/fs", "tokio/io-util"]
+# Enables experimental features (automatic offset reset and pagination wall bypass via id:< / id:> / id:<= / id:>=)
+experimental = []
+# Allows executing mutating operations in live fetch tests (unified standard with shikimori_api)
+mutating-tests = []
+# Disables Other(String) fallback variants in enums for strict backend schema auditing
+strict-schema = []
+
+[dependencies]
+# Network transport and rate limiting
+moonclient = { version = "0.1", path = "../moonclient", features = ["xml"] }
+
+# Async runtime
+tokio = { version = "1", features = ["rt", "rt-multi-thread", "macros", "time"] }
+async-trait = "0.1"
+
+# Logging and errors
+log = "0.4"
+thiserror = "2.0"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+quick-xml = { version = "0.42", features = ["serde", "serialize"] }
+
+# Utilities and dates
+chrono = { version = "0.4", features = ["serde"] }
+url = "2.5"
+bytes = "1.12"
+
+# File downloads (optional)
+futures-util = { version = "0.3", optional = true }
+
+# In-memory cryptographic secret protection
+secrecy = { version = "0.10", features = ["serde"] }
+subtle = "2.6"
+
+# Built-in MCP server (optional, enabled by default via the `mcp` feature)
+rmcp = { version = "3.14", default-features = false, features = ["server", "transport-io"], optional = true }
+base64 = { version = "0.23", optional = true }
+
+[dev-dependencies]
+# For tests and usage examples within the repository
+anyhow = "1.0"
+dotenvy = "0.15"
+env_logger = "0.11"
+pretty_assertions = "1.4"
+tokio = { version = "1.53", features = ["full"] }
+serde_urlencoded = "0.7"
+dialoguer = "0.12"
+mimalloc = "0.1"
+
+[[example]]
+name = "mcp_stdio_server"
+required-features = ["mcp"]
+
+[[example]]
+name = "mcp_host_integration"
+required-features = ["mcp"]
